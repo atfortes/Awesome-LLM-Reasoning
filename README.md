@@ -117,6 +117,10 @@ If you would like to test the symbolic reasoning ability of LLMs, take a look at
 
     *Bowen Jiang, Yangxinyu Xie, Zhuoqun Hao, Xiaomeng Wang, Tanwi Mallick, Weijie J. Su, Camillo J. Taylor, Dan Roth.* EMNLP'24
 
+1. **[Adversarial Math Word Problem Generation.](https://aclanthology.org/2024.findings-emnlp.292/)** [[code](https://github.com/ruoyuxie/adversarial_mwps_generation)]
+
+    *Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra.* Findings of EMNLP'24
+
 1. **[Iteration Head: A Mechanistic Study of Chain-of-Thought](https://arxiv.org/abs/2406.02128)**
 
     *Vivien Cabannes, Charles Arnal, Wassim Bouaziz, Alice Yang, Francois Charton, Julia Kempe.* NeurIPS'24

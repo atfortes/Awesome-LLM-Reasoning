@@ -721,6 +721,7 @@ If you would like to test the symbolic reasoning ability of LLMs, take a look at
 - **[LogiTorch](https://github.com/LogiTorch/logitorch)**  PyTorch-based library for logical reasoning on natural language.
 - **[salesforce/LAVIS](https://github.com/salesforce/LAVIS)**  One-stop Library for Language-Vision Intelligence.
 - **[facebookresearch/RAM](https://github.com/facebookresearch/RAM)**  A framework to study AI models in Reasoning, Alignment, and use of Memory (RAM).
+- **[Paper Notes — Top 100 LLM Reasoning Conference Papers](https://en.papernotes.org/topics/llm_reasoning/)** - Cross-conference Top 100 reading list (NeurIPS, ICLR, ICML, ACL) with structured method notes, key results, and limitations covering RLVR, test-time compute scaling, and process verification.
 
 <p align="right" style="font-size: 14px; color: #555; margin-top: 20px;">
     <a href="#readme-top" style="text-decoration: none; color: #007bff; font-weight: bold;">

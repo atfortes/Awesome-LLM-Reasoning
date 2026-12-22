@@ -557,6 +557,13 @@ If you would like to test the symbolic reasoning ability of LLMs, take a look at
 
 ### <h3 id="mllm">🧠 Multimodal Reasoning in Large Language Models<h3/>
 
+### 2026
+
+1. **[Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177)** [[GitHub](https://github.com/neuroailab/psi-0.6)] [[project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)]
+
+    *Khai Loong Aw, Klemen Kotar, Baihan Zhang, Yifan Liu, Lilian Chen, Atlas Kazemian, Rahul Venkatesh, and Daniel Yamins.* Preprint 2026
+
+
 ### 2025
 
 1. **[Introducing Visual Perception Token into Multimodal Large Language Model.](https://arxiv.org/abs/2502.17425)** [[code](https://github.com/yu-rp/VisualPerceptionToken)] [[model](https://huggingface.co/collections/rp-yu/vpt-models-67b6afdc8679a05a2876f07a)] [[dataset](https://huggingface.co/datasets/rp-yu/VPT_Datasets)]

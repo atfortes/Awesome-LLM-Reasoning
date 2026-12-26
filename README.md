@@ -89,6 +89,12 @@ If you would like to test the symbolic reasoning ability of LLMs, take a look at
 
 ## Analysis
 
+### 2026
+
+1. **[Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review.](https://arxiv.org/abs/2612.32959)**
+
+    *Zihan Chen, Di Mu.* Preprint'26
+
 ### 2025
 
 1. **[New Trends for Modern Machine Translation with Large Reasoning Models.](https://arxiv.org/abs/2503.10351)**

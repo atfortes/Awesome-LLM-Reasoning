@@ -727,6 +727,7 @@ If you would like to test the symbolic reasoning ability of LLMs, take a look at
         ↑ Back to Top ↑
     </a>
 </p>
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 
 
